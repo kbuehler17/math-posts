@@ -24,10 +24,12 @@ To quote Kontorovich again: "Math is not the fact, it's the why." Asking the que
 
 The photo, incidentally, is real: Garry Kasparov and me at a data and analytics event I organized in September 2017, a few months after his book Deep Thinking made the case for centaurs and a few months before AlphaZero ended it.  (I have no easy way to prove it is not AI generated.)
 
+![Garry Kasparov and Kevin Buehler at a data and analytics event in September 2017](../assets/kasparov-and-kevin-buehler-2017.png)
+
 
 Garry accepted that AI had surpassed him in chess.  Which fields come next after chess, coding and mathematics, and how readily will the rest of us accept it?
 
 
 #AI #innovation #mathematics
 
-Originally posted [October 28, 2026](https://www.linkedin.com/feed/update/urn:li:activity:7521208306925764608); reshared [November 25, 2026](https://www.linkedin.com/posts/kevinbuehler_ai-innovation-chess-activity-7531375080493232129-TCiq).
+Originally posted [October 28, 2026](https://www.linkedin.com/posts/kevinbuehler_ai-innovation-mathematics-share-7521208303796793344-b_PD/); reshared [November 25, 2026](https://www.linkedin.com/posts/kevinbuehler_ai-innovation-chess-activity-7531375080493232129-TCiq).
